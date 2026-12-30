@@ -2,5 +2,5 @@
 xenon-project
 mgchan-project
 ghost-project
-xenon=project
+xenon-project
 ruin-project
